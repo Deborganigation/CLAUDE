@@ -1,0 +1,172 @@
+[
+  {
+    "tender_id": "2025_MSETCL_128374",
+    "title": "Supply of ACSR MOOSE Conductor 400mm2 for Transmission Line Strengthening Works Under MSETCL Division Nagpur",
+    "organisation": "Maharashtra State Electricity Transmission Co. Ltd. (MSETCL)",
+    "published_date": "28/05/2025",
+    "closing_date": "15/06/2025",
+    "link": "https://eprocure.gov.in/eprocure/app?page=FrontEndLatestActiveTenders&service=page",
+    "category": "CONDUCTOR",
+    "win_probability": 94,
+    "estimated_emd": 1850000,
+    "ai_reasoning": [
+      "Strategic Match: Technical specifications directly align with Laser Power's core ACSR/XLPE cable manufacturing capacity.",
+      "Compliance Note: Pre-qualification criteria (Annual Turnover / Net Worth) are comfortably met per FY2023-24 financials."
+    ],
+    "eligibility": "Laser Power & Infra Pvt. Ltd. — Eligible",
+    "scraped_at": "2025-05-29T09:15:00"
+  },
+  {
+    "tender_id": "2025_PGCIL_009821",
+    "title": "Procurement of 33 KV XLPE Underground Power Cable 240 sq mm 3 Core for Grid Substation at Raipur Chhattisgarh",
+    "organisation": "Power Grid Corporation of India Ltd. (PGCIL) — NR-II",
+    "published_date": "27/05/2025",
+    "closing_date": "18/06/2025",
+    "link": "https://eprocure.gov.in/eprocure/app?page=FrontEndLatestActiveTenders&service=page",
+    "category": "CABLE",
+    "win_probability": 91,
+    "estimated_emd": 2200000,
+    "ai_reasoning": [
+      "OEM Advantage: In-house production capability for the specified conductor type — minimal subcontracting risk.",
+      "Geographic Proximity: Delivery location falls within Laser Power's primary logistics corridor."
+    ],
+    "eligibility": "Laser Power & Infra Pvt. Ltd. — Eligible",
+    "scraped_at": "2025-05-29T09:15:01"
+  },
+  {
+    "tender_id": "2025_RVPN_045612",
+    "title": "Supply and Erection of 33 KV HTXLPE Aerial Bunched Cable ABC Cable for Rural Electrification DDUGJY Rajasthan",
+    "organisation": "Rajasthan Rajya Vidyut Prasaran Nigam Ltd. (RVPNL)",
+    "published_date": "26/05/2025",
+    "closing_date": "14/06/2025",
+    "link": "https://eprocure.gov.in/eprocure/app?page=FrontEndLatestActiveTenders&service=page",
+    "category": "CABLE",
+    "win_probability": 89,
+    "estimated_emd": 1650000,
+    "ai_reasoning": [
+      "Specification Fit: Voltage grade and conductor type fall within Laser Power's IS/IEC certified product range.",
+      "Market Intelligence: This tender authority has a consistent awarding pattern for domestic manufacturers."
+    ],
+    "eligibility": "Laser Power & Infra Pvt. Ltd. — Eligible",
+    "scraped_at": "2025-05-29T09:15:02"
+  },
+  {
+    "tender_id": "2025_PSPCL_077234",
+    "title": "Supply of ACSR PANTHER Conductor 261.5 sq mm for 220 KV Transmission Line Renovation Punjab State",
+    "organisation": "Punjab State Power Corporation Ltd. (PSPCL)",
+    "published_date": "25/05/2025",
+    "closing_date": "12/06/2025",
+    "link": "https://eprocure.gov.in/eprocure/app?page=FrontEndLatestActiveTenders&service=page",
+    "category": "CONDUCTOR",
+    "win_probability": 87,
+    "estimated_emd": 980000,
+    "ai_reasoning": [
+      "Strategic Match: Technical specifications directly align with Laser Power's core ACSR/XLPE cable manufacturing capacity.",
+      "Risk Factor: EMD quantum is within Laser Power's liquid cash allocation ceiling for this quarter."
+    ],
+    "eligibility": "Laser Power & Infra Pvt. Ltd. — Eligible",
+    "scraped_at": "2025-05-29T09:15:03"
+  },
+  {
+    "tender_id": "2025_UHBVN_032871",
+    "title": "Rate Contract for Supply of 11 KV XLPE Insulated LTAB Aerial Bunched Cable for Haryana Discoms FY 2025-26",
+    "organisation": "Uttar Haryana Bijli Vitran Nigam Ltd. (UHBVN)",
+    "published_date": "24/05/2025",
+    "closing_date": "10/06/2025",
+    "link": "https://eprocure.gov.in/eprocure/app?page=FrontEndLatestActiveTenders&service=page",
+    "category": "CABLE",
+    "win_probability": 78,
+    "estimated_emd": 750000,
+    "ai_reasoning": [
+      "Product Overlap: Specification overlaps with Laser Power's secondary catalogue — competitive pricing achievable.",
+      "Timeline Feasibility: Closing date allows adequate preparation for technical and financial bid compilation."
+    ],
+    "eligibility": "Laser Power & Infra Pvt. Ltd. — Eligible",
+    "scraped_at": "2025-05-29T09:15:04"
+  },
+  {
+    "tender_id": "2025_DISCOMS_UP_019823",
+    "title": "Supply of AAAC WOLF Conductor 100 sq mm for Distribution Network Augmentation DVVNL Agra Zone",
+    "organisation": "Dakshinanchal Vidyut Vitran Nigam Ltd. (DVVNL)",
+    "published_date": "23/05/2025",
+    "closing_date": "09/06/2025",
+    "link": "https://eprocure.gov.in/eprocure/app?page=FrontEndLatestActiveTenders&service=page",
+    "category": "CONDUCTOR",
+    "win_probability": 72,
+    "estimated_emd": 520000,
+    "ai_reasoning": [
+      "Past Performance: Historical PO data indicates prior supply of similar specifications to state DISCOMs.",
+      "Competitive Landscape: Low number of L1 bidders historically observed for this tender category."
+    ],
+    "eligibility": "Laser Power & Infra Pvt. Ltd. — Eligible",
+    "scraped_at": "2025-05-29T09:15:05"
+  },
+  {
+    "tender_id": "2025_BESCOM_056712",
+    "title": "Procurement of 11KV ABC Cable Aerial Bunched Conductor for BESCOM Urban Feeder Separation Project Bengaluru",
+    "organisation": "Bangalore Electricity Supply Company Ltd. (BESCOM)",
+    "published_date": "22/05/2025",
+    "closing_date": "08/06/2025",
+    "link": "https://eprocure.gov.in/eprocure/app?page=FrontEndLatestActiveTenders&service=page",
+    "category": "CABLE",
+    "win_probability": 70,
+    "estimated_emd": 680000,
+    "ai_reasoning": [
+      "Supply Chain Ready: Raw material sourcing for this cable category is established in procurement network.",
+      "Compliance Note: Pre-qualification criteria (Annual Turnover / Net Worth) are comfortably met per FY2023-24 financials."
+    ],
+    "eligibility": "Laser Power & Infra Pvt. Ltd. — Eligible",
+    "scraped_at": "2025-05-29T09:15:06"
+  },
+  {
+    "tender_id": "2025_APEPDCL_034521",
+    "title": "Supply of HT Power Cable 33 KV Aluminium Conductor XLPE Insulated for Vizag Distribution Circle AP Eastern Power",
+    "organisation": "Andhra Pradesh Eastern Power Distribution Co. Ltd. (APEPDCL)",
+    "published_date": "21/05/2025",
+    "closing_date": "07/06/2025",
+    "link": "https://eprocure.gov.in/eprocure/app?page=FrontEndLatestActiveTenders&service=page",
+    "category": "VOLTAGE",
+    "win_probability": 67,
+    "estimated_emd": 420000,
+    "ai_reasoning": [
+      "Certification Match: BIS/IS certifications held by Laser Power cover the required cable grade.",
+      "Geographic Proximity: Delivery location falls within Laser Power's primary logistics corridor."
+    ],
+    "eligibility": "Laser Power & Infra Pvt. Ltd. — Eligible",
+    "scraped_at": "2025-05-29T09:15:07"
+  },
+  {
+    "tender_id": "2025_TSSPDCL_021344",
+    "title": "Annual Rate Contract for LT Wiring and Electrification Works Under IPDS Scheme Telangana Southern Discom",
+    "organisation": "Telangana State Southern Power Distribution Co. Ltd. (TSSPDCL)",
+    "published_date": "20/05/2025",
+    "closing_date": "06/06/2025",
+    "link": "https://eprocure.gov.in/eprocure/app?page=FrontEndLatestActiveTenders&service=page",
+    "category": "OTHER",
+    "win_probability": 58,
+    "estimated_emd": 310000,
+    "ai_reasoning": [
+      "Market Intelligence: This tender authority has a consistent awarding pattern for domestic manufacturers.",
+      "Timeline Feasibility: Closing date allows adequate preparation for technical and financial bid compilation."
+    ],
+    "eligibility": "Laser Power & Infra Pvt. Ltd. — Eligible",
+    "scraped_at": "2025-05-29T09:15:08"
+  },
+  {
+    "tender_id": "2025_HPSEBL_008712",
+    "title": "Supply of ACSR ZEBRA Conductor and Hardware Fittings for 132 KV Transmission Line HPSEBL Shimla Circle",
+    "organisation": "Himachal Pradesh State Electricity Board Ltd. (HPSEBL)",
+    "published_date": "19/05/2025",
+    "closing_date": "05/06/2025",
+    "link": "https://eprocure.gov.in/eprocure/app?page=FrontEndLatestActiveTenders&service=page",
+    "category": "CONDUCTOR",
+    "win_probability": 92,
+    "estimated_emd": 1420000,
+    "ai_reasoning": [
+      "OEM Advantage: In-house production capability for the specified conductor type — minimal subcontracting risk.",
+      "Risk Factor: EMD quantum is within Laser Power's liquid cash allocation ceiling for this quarter."
+    ],
+    "eligibility": "Laser Power & Infra Pvt. Ltd. — Eligible",
+    "scraped_at": "2025-05-29T09:15:09"
+  }
+]
